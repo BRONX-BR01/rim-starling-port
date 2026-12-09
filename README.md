@@ -3,7 +3,7 @@
 <h1 align="center">Rim, ported to Starling v0.9.1</h1>
 
 <p align="center"><b>Jaegers and Kaiju in Starling, running as a native mod.</b><br>
-Port by <b>Igor</b> · version <b>1.8.5</b> · personal use</p>
+Port by <b><a href="https://github.com/BRONX-BR01">Igor (BRONX-BR01)</a></b> · version <b>1.0 beta</b> · personal use</p>
 
 ![Cherno Alpha burning a Kaiju with its Incinerators](fotos/01-incinerator.jpg)
 
@@ -35,7 +35,7 @@ The original Rim is a Java mod. Starling v0.9.1 doesn't load Java mods, so I rew
 
 ### Installing
 
-1. Download [`smod/Rim-1.8.5.smod`](smod/Rim-1.8.5.smod).
+1. Download `Rim-1.0.0-beta.smod` from the [smod/](smod/) folder.
 2. Put the file in Starling's mods folder.
 3. Open the game and tap **Compile**. Starling compiles the mod on the spot, using the SDK at commit `ff93d2095e`, the same one I test against.
 4. Create or open a world. You get the field manual the first time you join.
@@ -87,12 +87,12 @@ The source is in this repository (`src/`, `assets/`, `data/`). `Cargo.toml` expe
 zip -0 -r Rim.smod Cargo.lock Cargo.toml assets data icon.png src sunrise-mod.toml
 ```
 
-More technical details (in Portuguese) are in [NOTAS-DO-PORT.md](NOTAS-DO-PORT.md).
+Version 1.0 beta is the new version number of the port (the earlier builds went up to 1.8.5). More technical details (in Portuguese) are in [NOTAS-DO-PORT.md](NOTAS-DO-PORT.md).
 
 ## Credits
 
 - **Original mod:** [Rim](https://www.curseforge.com/minecraft/mc-mods/rim) by **ThePoupyBuTers**. The whole idea, the models, textures, sounds and design are theirs. This port is only an adaptation for Starling.
-- **Starling v0.9.1 port:** Igor.
+- **Starling v0.9.1 port:** Port by Igor, [github.com/BRONX-BR01](https://github.com/BRONX-BR01).
 - Rim is a fan-made mod, not affiliated with the owners of Pacific Rim.
 
 > **Personal use only.** The original mod is "All Rights Reserved". This repository is private and only exists so I can keep my port. Do not redistribute the `.smod` or the code.
