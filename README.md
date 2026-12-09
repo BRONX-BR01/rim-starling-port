@@ -1,9 +1,9 @@
 <p align="center"><img src="icon.png" width="96" alt="Rim"></p>
 
-<h1 align="center">Rim, ported to Starling v0.9.1</h1>
+<h1 align="center">Rim, ported to Starling v0.9.1 by BRONX-BR01</h1>
 
 <p align="center"><b>Jaegers and Kaiju in Starling, running as a native mod.</b><br>
-Port by <b><a href="https://github.com/BRONX-BR01">Igor (BRONX-BR01)</a></b> · version <b>1.0 beta</b> · personal use</p>
+Port by <b><a href="https://github.com/BRONX-BR01">BRONX-BR01</a></b> · version <b>1.0 beta</b> · personal use</p>
 
 ![Cherno Alpha burning a Kaiju with its Incinerators](fotos/01-incinerator.jpg)
 
@@ -92,7 +92,7 @@ Version 1.0 beta is the new version number of the port (the earlier builds went 
 ## Credits
 
 - **Original mod:** [Rim](https://www.curseforge.com/minecraft/mc-mods/rim) by **ThePoupyBuTers**. The whole idea, the models, textures, sounds and design are theirs. This port is only an adaptation for Starling.
-- **Starling v0.9.1 port:** Port by Igor, [github.com/BRONX-BR01](https://github.com/BRONX-BR01).
+- **Starling v0.9.1 port:** Port by [BRONX-BR01](https://github.com/BRONX-BR01).
 - Rim is a fan-made mod, not affiliated with the owners of Pacific Rim.
 
 > **Personal use only.** The original mod is "All Rights Reserved". This repository is private and only exists so I can keep my port. Do not redistribute the `.smod` or the code.
