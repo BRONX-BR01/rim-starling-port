@@ -1,8 +1,10 @@
 id = "rim"
 name = "Rim"
-version = "1.8.5"
-description = "Port pessoal do mod Rim (Pacific Rim): Kaiju e Jaegers, blocos, itens e receitas. 1.8.2: mira em 3a pessoa (tiros saem do centro da tela) e defesa no botao de agachar (toque). 1.8.1: interior do Kaiju morto montado de verdade (antes ficava vazio) e barra de vida do Kaiju no topo da tela. 1.8.0: o Kaiju morto vira carcaca; entre pela boca no interior do corpo (dimensao rim:kaiju_interior) para colher orgaos, parasitas, Kaiju Blue e fragmentos de cerebro, como no original."
-authors = ["Igor"]
+version = "1.0.0-beta"
+description = "Starling port of the Rim mod (Pacific Rim): Kaiju and Jaegers, Kaiju interiors, Jaeger wrecks, the Kaiju Dealer villager, blocks, items and recipes. Port by BRONX-BR01 (github.com/BRONX-BR01)."
+authors = ["BRONX-BR01 (port)"]
+credits = "Port by BRONX-BR01 - https://github.com/BRONX-BR01. Original Rim mod (NeoForge) by the Rim Mod Team."
+homepage = "https://github.com/BRONX-BR01"
 side = "both"
 api = "0.2"
 capabilities = ["registries"]
