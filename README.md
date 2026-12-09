@@ -1,98 +1,98 @@
 <p align="center"><img src="icon.png" width="96" alt="Rim"></p>
 
-<h1 align="center">Rim, port para o Starling v0.9.1</h1>
+<h1 align="center">Rim, ported to Starling v0.9.1</h1>
 
-<p align="center"><b>Jaegers e Kaiju no Starling, rodando como mod nativo.</b><br>
-Port feito por <b>Igor</b> · versão <b>1.8.5</b> · uso pessoal</p>
+<p align="center"><b>Jaegers and Kaiju in Starling, running as a native mod.</b><br>
+Port by <b>Igor</b> · version <b>1.8.5</b> · personal use</p>
 
-![Cherno Alpha usando os Incineradores contra um Kaiju](fotos/01-incinerator.jpg)
+![Cherno Alpha burning a Kaiju with its Incinerators](fotos/01-incinerator.jpg)
 
 ---
 
-## Sobre o mod
+## About the mod
 
-Monstros gigantes saem do mar e atacam a sua costa, e cada ataque é pior que o anterior. Para enfrentá-los você monta robôs gigantes, os **Jaegers**, entra no conn-pod e pilota.
+Giant monsters rise from the sea and attack your coastline, and each attack is worse than the last. To fight back you build giant robots, the **Jaegers**, climb into the conn-pod and pilot them.
 
-- **Escala gigante.** Jaegers e Kaiju têm mais ou menos o tamanho dos filmes. Eles atravessam a arrebentação, deixam pegadas, abrem crateras e podem perder membros. Cada parte do corpo tem a sua própria caixa de acerto.
-- **Jaegers pilotáveis.** Gipsy Danger, Cherno Alpha, Striker Eureka, Crimson Typhoon, Coyote Tango e Horizon Brave, cada um com a sua arma e os seus golpes especiais. O movimento é pesado e demora para arrancar e parar, como uma máquina de verdade.
-- **Kaiju.** Oito monstros, de Categoria I a V: Knifehead, Leatherback, Otachi, Raiju, Scunner, Slattern, Karloff e Spineback. Cada um tem os seus ataques, combos e defesas. Golpes fortes fazem o Kaiju cambalear, e um Kaiju muito ferido entra em fúria.
-- **Ataques e alertas.** Os Kaiju chegam pelo mar ou cavam a terra por dentro do continente. Um alerta avisa antes do desembarque, as sirenes tocam e, mais tarde, vêm os eventos duplos com Kaiju mais fortes.
-- **Kaiju Blue.** Um fluido tóxico que se espalha pelo chão e envenena quem pisa nele. Você vai precisar de roupa hazmat.
-- **Carcaças e o interior do Kaiju.** O Kaiju morto fica no mundo como carcaça. Entre pela boca para chegar ao interior do corpo e colha couro, ossos, dentes, Kaiju Blue e, às vezes, fragmentos de cérebro, que servem para os Jaegers mais fortes e para os upgrades. Cuidado com os parasitas.
-- **Bases e progressão.** Núcleos de Jaeger que se montam sozinhos, Jaeger Bay para reparar e recarregar, destroços de Jaeger pelo mundo, o vendedor de partes de Kaiju na vila, upgrades, scanner de Kaiju, manual de campo e conquistas.
-- **A Fenda (Breach).** A fenda no fundo do oceano é de onde os Kaiju vêm. No port ela funciona como sistema de eventos: alertas, desembarque, Kaiju emergindo, nadando e recuando.
+- **Giant scale.** Jaegers and Kaiju are roughly the size they are in the films. They wade through the surf, leave footprints, open craters and can lose limbs. Every body part has its own hitbox.
+- **Pilotable Jaegers.** Gipsy Danger, Cherno Alpha, Striker Eureka, Crimson Typhoon, Coyote Tango and Horizon Brave, each with its own weapon and signature moves. Movement is heavy and slow to start and stop, like a real machine.
+- **Kaiju.** Eight monsters from Category I to V: Knifehead, Leatherback, Otachi, Raiju, Scunner, Slattern, Karloff and Spineback. Each has its own attacks, combos and defenses. Heavy hits make a Kaiju stagger, and a badly hurt Kaiju becomes enraged.
+- **Attacks and alerts.** Kaiju come in from the sea or burrow up inland. An alert warns you before landfall, the sirens go off, and later on Double Events bring stronger Kaiju.
+- **Kaiju Blue.** A toxic fluid that spreads across the ground and poisons anyone standing in it. You'll need hazmat gear.
+- **Carcasses and the Kaiju interior.** A dead Kaiju stays in the world as a carcass. Go in through the mouth to reach the inside of the body and harvest hide, bone, teeth, Kaiju Blue and sometimes Brain Fragments, which you need for the stronger Jaegers and for upgrades. Watch out for parasites.
+- **Bases and progression.** Jaeger Cores that assemble themselves, the Jaeger Bay to repair and recharge, Jaeger wrecks around the world, the Kaiju parts dealer in villages, upgrades, the Kaiju scanner, the field manual and advancements.
+- **The Breach.** The rift on the ocean floor is where the Kaiju come from. In this port it works as the event system: alerts, landfall, Kaiju emerging, swimming and retreating.
 
-## Fotos
+## Screenshots
 
 | | |
 |---|---|
-| ![Karloff vindo pelo mar](fotos/02-karloff-handshake.jpg) | ![Piloto ao lado do Cherno Alpha](fotos/03-cherno-piloto.jpg) |
-| ![Cherno Alpha no pôr do sol](fotos/04-por-do-sol.jpg) | ![Jaeger à noite](fotos/05-noite.jpg) |
+| ![Karloff coming in from the sea](fotos/02-karloff-handshake.jpg) | ![Pilot next to Cherno Alpha](fotos/03-cherno-piloto.jpg) |
+| ![Cherno Alpha at sunset](fotos/04-por-do-sol.jpg) | ![A Jaeger at night](fotos/05-noite.jpg) |
 
-## Como o meu port funciona
+## How my port works
 
-O Rim original é um mod Java. O Starling v0.9.1 não carrega mods Java, então eu reescrevi o mod em **Rust** como um mod nativo (`.smod`), em cima da API de mods do Starling. A meta é ser fiel ao original: a IA dos Kaiju, os golpes, a passada gigante, os efeitos e os números vêm das classes do mod original, traduzidas uma por uma.
+The original Rim is a Java mod. Starling v0.9.1 doesn't load Java mods, so I rewrote the mod in **Rust** as a native mod (`.smod`) on top of Starling's mod API. The goal is to stay faithful to the original: the Kaiju AI, the attacks, the giant gait, the effects and the numbers all come from the original mod's classes, translated one by one.
 
-### Instalar
+### Installing
 
-1. Baixe [`smod/Rim-1.8.5.smod`](smod/Rim-1.8.5.smod).
-2. Coloque o arquivo na pasta de mods do Starling.
-3. Abra o jogo e toque em **Compile**. O Starling compila o mod na hora; ele usa o SDK do commit `ff93d2095e`, que é o mesmo que eu uso para testar.
-4. Crie ou abra um mundo. Na primeira entrada você recebe o manual de campo.
+1. Download [`smod/Rim-1.8.5.smod`](smod/Rim-1.8.5.smod).
+2. Put the file in Starling's mods folder.
+3. Open the game and tap **Compile**. Starling compiles the mod on the spot, using the SDK at commit `ff93d2095e`, the same one I test against.
+4. Create or open a world. You get the field manual the first time you join.
 
-### Controles (toque)
+### Controls (touch)
 
-O Starling não tem botões virtuais próprios para mods, então os comandos do Jaeger usam os botões normais do jogo:
+Starling has no virtual buttons of its own for mods, so the Jaeger controls use the game's regular buttons:
 
-| Ação | Botão |
+| Action | Button |
 |---|---|
-| Soco / combo | Atacar (espada) |
-| Arma principal | Usar |
-| Golpe especial e Ground Slam | R, Z e X |
-| Esquiva | Pular (toque) |
-| Afterburner (jatos das costas) | Pular (segurar) |
-| Defesa / Parry | **Agachar (segurar)** ou C |
-| Sair do Jaeger | **Dois toques em agachar** |
+| Punch / combo | Attack (sword) |
+| Main weapon | Use |
+| Signature move and Ground Slam | R, Z and X |
+| Dodge | Jump (tap) |
+| Afterburner (back jets) | Jump (hold) |
+| Brace / Parry | **Sneak (hold)** or C |
+| Leave the Jaeger | **Double tap sneak** |
 
-Na tela aparece o painel do Jaeger (casco, reator e velocidade), a lista de golpes, o estado do Drift, a barra de vida do Kaiju no topo e o aviso **PARRY** quando dá para aparar o golpe.
+The screen shows the Jaeger panel (hull, reactor and speed), the move list, the Drift status, the Kaiju health bar at the top and the **PARRY** alert when a blow can be parried.
 
-### Comandos (op)
+### Commands (op)
 
-- `/rim breach status` mostra o estado da Fenda e quando vem o próximo ataque.
-- `/rim breach trigger [categoria]` chama um ataque de Kaiju agora (categoria de 1 a 5).
+- `/rim breach status` shows the Breach status and when the next attack is due.
+- `/rim breach trigger [category]` starts a Kaiju attack right now (category 1 to 5).
 
-### Configuração
+### Configuration
 
-Tudo fica em `config/rim.json`, criado na primeira vez que o jogo abre. Algumas opções úteis:
+Everything lives in `config/rim.json`, created the first time the game starts. Some useful options:
 
-- `movement.sneak_braces`: agachar vira defesa (ligado para jogar no toque).
-- `movement.afterburner_always_lift`: o afterburner sempre tira o Jaeger do chão.
-- `hud.kaiju_boss_bars`: barra de vida do Kaiju no topo.
-- `hud.aim_from_camera`: mira pelo centro da câmera em terceira pessoa.
-- `destruction.level`, `destruction.debris`, `destruction.impact_fires`: quanto os gigantes destroem o mundo.
-- `collision.giants_solid`: Jaegers e Kaiju não atravessam uns aos outros.
-- `events.enabled`, `events.first_event_delay_days`, `events.min_interval_days`, `events.max_interval_days`: o calendário dos ataques.
-- `bodies.kaiju_carcasses`, `bodies.kaiju_interiors`, `bodies.carcass_rot_days`: carcaças e interior.
-- `combat.pace`, `effects.intensity`: velocidade do combate e quantidade de efeitos.
+- `movement.sneak_braces`: sneaking braces the Jaeger (on, for touch play).
+- `movement.afterburner_always_lift`: the afterburner always lifts the Jaeger off the ground.
+- `hud.kaiju_boss_bars`: Kaiju health bar at the top of the screen.
+- `hud.aim_from_camera`: aim from the center of the camera in third person.
+- `destruction.level`, `destruction.debris`, `destruction.impact_fires`: how much the giants wreck the world.
+- `collision.giants_solid`: Jaegers and Kaiju can't pass through each other.
+- `events.enabled`, `events.first_event_delay_days`, `events.min_interval_days`, `events.max_interval_days`: the attack schedule.
+- `bodies.kaiju_carcasses`, `bodies.kaiju_interiors`, `bodies.carcass_rot_days`: carcasses and the interior.
+- `combat.pace`, `effects.intensity`: combat speed and amount of effects.
 
-### O que ainda não está no port
+### Not ported yet
 
-A estrutura física da Fenda (com guardião e a carga para selar), a defesa das vilas, o relatório de dano e o ovo de Kaiju ainda não foram portados. O resto segue o original.
+The physical Breach structure (with its guardian and the charge to seal it), village defense, the damage report and the Kaiju egg are not ported yet. Everything else follows the original.
 
-## Para compilar o código
+## Building from source
 
-O código está neste repositório (`src/`, `assets/`, `data/`). O `Cargo.toml` espera o SDK do Starling em `.sunrise/sdk/api` no commit `ff93d2095e`. Os testes rodam com `cargo test --offline`. Para gerar o `.smod`:
+The source is in this repository (`src/`, `assets/`, `data/`). `Cargo.toml` expects the Starling SDK at `.sunrise/sdk/api`, at commit `ff93d2095e`. Run the tests with `cargo test --offline`. To build the `.smod`:
 
 ```
 zip -0 -r Rim.smod Cargo.lock Cargo.toml assets data icon.png src sunrise-mod.toml
 ```
 
-Mais detalhes técnicos estão em [NOTAS-DO-PORT.md](NOTAS-DO-PORT.md).
+More technical details (in Portuguese) are in [NOTAS-DO-PORT.md](NOTAS-DO-PORT.md).
 
-## Créditos
+## Credits
 
-- **Mod original:** [Rim](https://www.curseforge.com/minecraft/mc-mods/rim), por **ThePoupyBuTers**. Toda a ideia, os modelos, as texturas, os sons e o design são dele. Este port é só uma adaptação para o Starling.
-- **Port para o Starling v0.9.1:** Igor.
-- Rim é um mod feito por fã, sem ligação com os donos de Pacific Rim.
+- **Original mod:** [Rim](https://www.curseforge.com/minecraft/mc-mods/rim) by **ThePoupyBuTers**. The whole idea, the models, textures, sounds and design are theirs. This port is only an adaptation for Starling.
+- **Starling v0.9.1 port:** Igor.
+- Rim is a fan-made mod, not affiliated with the owners of Pacific Rim.
 
-> **Uso pessoal.** O mod original é "All Rights Reserved". Este repositório é privado e serve só para eu guardar o meu port. Não redistribua o `.smod` nem o código.
+> **Personal use only.** The original mod is "All Rights Reserved". This repository is private and only exists so I can keep my port. Do not redistribute the `.smod` or the code.
