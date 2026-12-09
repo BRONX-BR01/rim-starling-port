@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=y": {
+   "model": "rim:block/kaiju_sinew"
+  },
+  "axis=z": {
+   "model": "rim:block/kaiju_sinew",
+   "x": 90
+  },
+  "axis=x": {
+   "model": "rim:block/kaiju_sinew",
+   "x": 90,
+   "y": 90
+  }
+ }
+}

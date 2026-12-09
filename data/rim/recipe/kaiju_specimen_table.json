@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["BTB", "PPP"],
+  "key": {
+    "B": "minecraft:glass_bottle",
+    "T": "rim:kaiju_tooth",
+    "P": "#minecraft:planks"
+  },
+  "result": {"id": "rim:kaiju_specimen_table", "count": 1}
+}

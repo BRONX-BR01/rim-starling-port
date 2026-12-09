@@ -1,0 +1,19 @@
+{
+  "template": "minecraft:stick",
+  "max_stack_size": 16,
+  "rarity": "rare",
+  "components": {
+    "minecraft:lore": [
+      {
+        "translate": "item.rim.spineback_quill.tooltip.0",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "translate": "item.rim.spineback_quill.tooltip.1",
+        "color": "gray",
+        "italic": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "template": "minecraft:stick",
+  "max_stack_size": 1,
+  "rarity": "epic",
+  "components": {
+    "minecraft:lore": [
+      {
+        "translate": "upgrade.rim.precursor.desc",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "translate": "tooltip.rim.implant.use",
+        "color": "dark_gray",
+        "italic": false,
+        "with": [
+          "4"
+        ]
+      }
+    ],
+    "minecraft:damage_resistant": {
+      "types": "#minecraft:is_fire"
+    }
+  }
+}

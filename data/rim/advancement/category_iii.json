@@ -1,0 +1,13 @@
+{
+  "parent": "rim:first_kill",
+  "display": {
+    "icon": {"id": "rim:knifehead_crest"},
+    "title": {"translate": "advancements.rim.category_iii.title"},
+    "description": {"translate": "advancements.rim.category_iii.description"},
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {"trigger": {"trigger": "minecraft:impossible"}}
+}

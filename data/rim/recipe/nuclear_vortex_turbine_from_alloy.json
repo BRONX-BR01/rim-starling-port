@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["CAC", "RLR", "CAC"],
+  "key": {
+    "C": "minecraft:copper_block",
+    "A": "rim:precursor_alloy",
+    "R": "minecraft:redstone_block",
+    "L": "minecraft:lava_bucket"
+  },
+  "result": {"id": "rim:nuclear_vortex_turbine", "count": 1}
+}

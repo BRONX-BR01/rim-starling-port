@@ -1,0 +1,60 @@
+{
+  "template": "minecraft:stick",
+  "max_stack_size": 1,
+  "rarity": "epic",
+  "components": {
+    "minecraft:lore": [
+      {
+        "translate": "jaeger.rim.mark",
+        "color": "gold",
+        "italic": false,
+        "with": [
+          "4"
+        ]
+      },
+      {
+        "translate": "jaeger.rim.crimson_typhoon.desc",
+        "color": "gray",
+        "italic": true
+      },
+      {
+        "translate": "tooltip.rim.core.weapon",
+        "color": "blue",
+        "italic": false,
+        "with": [
+          {
+            "translate": "weapon.rim.plasma_repeater"
+          }
+        ]
+      },
+      {
+        "translate": "tooltip.rim.core.special",
+        "color": "blue",
+        "italic": false,
+        "with": [
+          {
+            "translate": "special.rim.thundercloud"
+          }
+        ]
+      },
+      {
+        "translate": "tooltip.rim.core.stats",
+        "color": "dark_gray",
+        "italic": false,
+        "with": [
+          "560",
+          "30"
+        ]
+      },
+      {
+        "translate": "tooltip.rim.core.use",
+        "color": "dark_gray",
+        "italic": false
+      }
+    ],
+    "minecraft:enchantment_glint_override": true,
+    "minecraft:damage_resistant": {
+      "types": "#minecraft:is_fire"
+    }
+  }
+}

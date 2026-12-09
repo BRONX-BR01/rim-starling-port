@@ -1,0 +1,4 @@
+{
+  "parent": "rim:block/tiled/t39",
+  "textures": {"all": "rim:block/kaiju_heart"}
+}

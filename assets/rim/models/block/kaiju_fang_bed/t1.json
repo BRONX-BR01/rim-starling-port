@@ -1,0 +1,4 @@
+{
+  "parent": "rim:block/tiled/t1",
+  "textures": {"all": "rim:block/kaiju_fang_bed"}
+}

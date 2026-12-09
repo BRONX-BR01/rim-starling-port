@@ -1,0 +1,12 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "rim:block/kaiju_mucus_0"
+   },
+   {
+    "model": "rim:block/kaiju_mucus_1"
+   }
+  ]
+ }
+}

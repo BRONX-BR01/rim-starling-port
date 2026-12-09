@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "rim:kaiju_bone_powder",
+    "rim:kaiju_bone_powder",
+    "minecraft:sugar"
+  ],
+  "result": {"id": "rim:potency_tonic", "count": 1}
+}

@@ -1,0 +1,7 @@
+{
+  "type": "rim:jaeger_wreck",
+  "biomes": "#rim:has_structure/jaeger_wreck",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

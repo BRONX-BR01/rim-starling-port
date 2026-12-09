@@ -1,0 +1,7 @@
+{
+  "gives": {"id": "rim:nuclear_vortex_turbine"},
+  "max_uses": 1,
+  "reputation_discount": 0.05,
+  "wants": {"id": "minecraft:emerald", "count": 40},
+  "xp": 30
+}

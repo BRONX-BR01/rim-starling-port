@@ -1,0 +1,4 @@
+{
+  "parent": "rim:block/tiled_carpet/p2",
+  "textures": {"all": "rim:block/kaiju_ichor"}
+}

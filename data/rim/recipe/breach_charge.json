@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["TPT", "FNV", "TPT"],
+  "key": {
+    "T": "minecraft:tnt",
+    "P": "rim:hull_plating",
+    "F": "rim:kaiju_brain_fragment",
+    "N": "rim:nuclear_vortex_turbine",
+    "V": "rim:kaiju_blue_vial"
+  },
+  "result": {"id": "rim:breach_charge", "count": 1}
+}

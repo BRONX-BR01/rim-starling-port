@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=y": {
+   "model": "rim:block/kaiju_cartilage_ring"
+  },
+  "axis=z": {
+   "model": "rim:block/kaiju_cartilage_ring",
+   "x": 90
+  },
+  "axis=x": {
+   "model": "rim:block/kaiju_cartilage_ring",
+   "x": 90,
+   "y": 90
+  }
+ }
+}

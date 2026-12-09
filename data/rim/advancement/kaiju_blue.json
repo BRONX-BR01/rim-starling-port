@@ -1,0 +1,13 @@
+{
+  "parent": "rim:root",
+  "display": {
+    "icon": {"id": "rim:kaiju_blue_vial"},
+    "title": {"translate": "advancements.rim.kaiju_blue.title"},
+    "description": {"translate": "advancements.rim.kaiju_blue.description"},
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {"vial": {"trigger": "minecraft:inventory_changed", "conditions": {"items": [{"items": ["rim:kaiju_blue_vial"]}]}}}
+}

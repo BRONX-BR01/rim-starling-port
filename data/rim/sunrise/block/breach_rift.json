@@ -1,0 +1,10 @@
+{
+  "template": "minecraft:cobweb",
+  "properties": {
+    "hardness": -1.0,
+    "explosion_resistance": 3600000.0,
+    "light": 15,
+    "map_color": 17,
+    "sounds": "minecraft:amethyst_block"
+  }
+}

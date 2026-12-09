@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {"end": "rim:block/kaiju_marrow_end", "side": "rim:block/kaiju_marrow"}
+}

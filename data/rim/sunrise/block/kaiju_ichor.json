@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:white_carpet",
+  "properties": {
+    "hardness": 0.1,
+    "explosion_resistance": 0.1,
+    "light": 9,
+    "map_color": 17,
+    "sounds": "minecraft:honey_block",
+    "occludes": false
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["PCP", "ATA", "KAK"],
+  "key": {
+    "P": "rim:hull_plating",
+    "C": "rim:conn_pod",
+    "A": "rim:hydraulic_actuator",
+    "T": "rim:nuclear_vortex_turbine",
+    "K": "rim:kaiju_tooth"
+  },
+  "result": {"id": "rim:crimson_typhoon_core", "count": 1}
+}

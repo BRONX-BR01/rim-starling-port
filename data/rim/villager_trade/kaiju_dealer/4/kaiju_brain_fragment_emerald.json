@@ -1,0 +1,7 @@
+{
+  "gives": {"id": "minecraft:emerald", "count": 8},
+  "max_uses": 8,
+  "reputation_discount": 0.05,
+  "wants": {"id": "rim:kaiju_brain_fragment"},
+  "xp": 30
+}

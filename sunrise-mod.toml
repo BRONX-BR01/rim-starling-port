@@ -1,0 +1,12 @@
+id = "rim"
+name = "Rim"
+version = "1.8.5"
+description = "Port pessoal do mod Rim (Pacific Rim): Kaiju e Jaegers, blocos, itens e receitas. 1.8.2: mira em 3a pessoa (tiros saem do centro da tela) e defesa no botao de agachar (toque). 1.8.1: interior do Kaiju morto montado de verdade (antes ficava vazio) e barra de vida do Kaiju no topo da tela. 1.8.0: o Kaiju morto vira carcaca; entre pela boca no interior do corpo (dimensao rim:kaiju_interior) para colher orgaos, parasitas, Kaiju Blue e fragmentos de cerebro, como no original."
+authors = ["Igor"]
+side = "both"
+api = "0.2"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+sunrise = "ff93d2095eceb02401ea97a7f2c1ae5c14a6026b"

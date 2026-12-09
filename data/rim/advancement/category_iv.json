@@ -1,0 +1,13 @@
+{
+  "parent": "rim:category_iii",
+  "display": {
+    "icon": {"id": "rim:kaiju_brain_fragment"},
+    "title": {"translate": "advancements.rim.category_iv.title"},
+    "description": {"translate": "advancements.rim.category_iv.description"},
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {"trigger": {"trigger": "minecraft:impossible"}}
+}

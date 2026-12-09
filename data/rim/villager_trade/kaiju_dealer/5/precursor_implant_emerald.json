@@ -1,0 +1,7 @@
+{
+  "gives": {"id": "minecraft:emerald", "count": 48},
+  "max_uses": 1,
+  "reputation_discount": 0.05,
+  "wants": {"id": "rim:precursor_implant"},
+  "xp": 30
+}

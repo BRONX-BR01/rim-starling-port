@@ -1,0 +1,19 @@
+{
+  "template": "minecraft:stick",
+  "max_stack_size": 16,
+  "components": {
+    "minecraft:lore": [
+      {
+        "translate": "item.rim.kaiju_blue_vial.tooltip.0",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "translate": "item.rim.kaiju_blue_vial.tooltip.1",
+        "color": "gray",
+        "italic": false
+      }
+    ],
+    "minecraft:enchantment_glint_override": true
+  }
+}

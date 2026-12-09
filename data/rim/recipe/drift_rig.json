@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["CHC", "INI", "R R"],
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "H": "minecraft:iron_helmet",
+    "I": "rim:control_circuit",
+    "N": "rim:neural_interface",
+    "R": "minecraft:redstone"
+  },
+  "result": {"id": "rim:drift_rig", "count": 1}
+}

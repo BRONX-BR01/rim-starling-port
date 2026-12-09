@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["CDC", "RLR", "CDC"],
+  "key": {
+    "C": "minecraft:copper_block",
+    "D": "minecraft:diamond",
+    "R": "minecraft:redstone_block",
+    "L": "minecraft:lava_bucket"
+  },
+  "result": {"id": "rim:nuclear_vortex_turbine", "count": 1}
+}

@@ -1,0 +1,13 @@
+{
+  "template": "minecraft:white_carpet",
+  "properties": {
+    "hardness": 0.0,
+    "explosion_resistance": 0.0,
+    "light": 6,
+    "map_color": 17,
+    "sounds": "minecraft:honey_block",
+    "replaceable": true,
+    "occludes": false
+  },
+  "item": false
+}

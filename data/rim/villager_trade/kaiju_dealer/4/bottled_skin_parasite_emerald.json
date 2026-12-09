@@ -1,0 +1,7 @@
+{
+  "gives": {"id": "minecraft:emerald", "count": 10},
+  "max_uses": 6,
+  "reputation_discount": 0.05,
+  "wants": {"id": "rim:bottled_skin_parasite"},
+  "xp": 30
+}

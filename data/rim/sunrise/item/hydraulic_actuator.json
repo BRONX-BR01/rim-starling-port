@@ -1,0 +1,12 @@
+{
+  "template": "minecraft:stick",
+  "components": {
+    "minecraft:lore": [
+      {
+        "translate": "item.rim.hydraulic_actuator.tooltip.0",
+        "color": "gray",
+        "italic": false
+      }
+    ]
+  }
+}

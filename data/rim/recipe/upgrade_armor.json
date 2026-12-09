@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["HPH", "PCP", "HPH"],
+  "key": {
+    "H": "rim:kaiju_hide",
+    "P": "rim:hull_plating",
+    "C": "rim:control_circuit"
+  },
+  "result": {"id": "rim:upgrade_armor", "count": 1}
+}

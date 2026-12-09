@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["IPI", "RWR", "IPI"],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "P": "minecraft:piston",
+    "R": "minecraft:redstone",
+    "W": "minecraft:water_bucket"
+  },
+  "result": {"id": "rim:hydraulic_actuator", "count": 1}
+}

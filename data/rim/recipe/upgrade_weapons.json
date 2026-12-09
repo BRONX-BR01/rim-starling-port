@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["DVD", "VCV", "DVD"],
+  "key": {
+    "D": "minecraft:diamond",
+    "V": "rim:kaiju_blue_vial",
+    "C": "rim:control_circuit"
+  },
+  "result": {"id": "rim:upgrade_weapons", "count": 1}
+}

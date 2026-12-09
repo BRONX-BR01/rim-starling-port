@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {"rolls": {"type": "minecraft:uniform", "min": 3, "max": 6}, "entries": [
+      {"type": "minecraft:item", "name": "minecraft:rotten_flesh", "weight": 30, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 7}}]},
+      {"type": "minecraft:item", "name": "minecraft:bone", "weight": 25, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 6}}]},
+      {"type": "minecraft:item", "name": "minecraft:kelp", "weight": 15, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 3, "max": 9}}]},
+      {"type": "minecraft:item", "name": "minecraft:cod", "weight": 10, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 4}}]},
+      {"type": "minecraft:item", "name": "minecraft:salmon", "weight": 8, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]},
+      {"type": "minecraft:item", "name": "minecraft:string", "weight": 8, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 5}}]},
+      {"type": "minecraft:item", "name": "minecraft:iron_chain", "weight": 6, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]}
+    ]},
+    {"rolls": {"type": "minecraft:uniform", "min": 3, "max": 5}, "entries": [
+      {"type": "minecraft:item", "name": "minecraft:iron_nugget", "weight": 20, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 4, "max": 12}}]},
+      {"type": "minecraft:item", "name": "minecraft:iron_ingot", "weight": 12, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 4}}]},
+      {"type": "minecraft:item", "name": "minecraft:gold_nugget", "weight": 12, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 3, "max": 9}}]},
+      {"type": "minecraft:item", "name": "minecraft:copper_ingot", "weight": 12, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 6}}]},
+      {"type": "minecraft:item", "name": "minecraft:prismarine_shard", "weight": 10, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 6}}]},
+      {"type": "minecraft:item", "name": "minecraft:nautilus_shell", "weight": 6, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 2}}]}
+    ]},
+    {"rolls": {"type": "minecraft:uniform", "min": 2, "max": 4}, "entries": [
+      {"type": "minecraft:item", "name": "minecraft:gold_ingot", "weight": 14, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 4}}]},
+      {"type": "minecraft:item", "name": "minecraft:emerald", "weight": 10, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]},
+      {"type": "minecraft:item", "name": "minecraft:prismarine_crystals", "weight": 10, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 5}}]},
+      {"type": "minecraft:item", "name": "minecraft:nautilus_shell", "weight": 8, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]},
+      {"type": "minecraft:item", "name": "minecraft:diamond", "weight": 4, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 2}}]},
+      {"type": "minecraft:item", "name": "rim:kaiju_tooth", "weight": 8, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]}
+    ]},
+    {"rolls": {"type": "minecraft:uniform", "min": 1, "max": 3}, "entries": [
+      {"type": "minecraft:item", "name": "rim:hull_plating", "weight": 14, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]},
+      {"type": "minecraft:item", "name": "rim:hydraulic_actuator", "weight": 10, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 2}}]},
+      {"type": "minecraft:item", "name": "rim:control_circuit", "weight": 8, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 2}}]},
+      {"type": "minecraft:item", "name": "minecraft:diamond", "weight": 6, "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]},
+      {"type": "minecraft:item", "name": "minecraft:heart_of_the_sea", "weight": 2, "functions": [{"function": "minecraft:set_count", "count": 1}]},
+      {"type": "minecraft:item", "name": "rim:kaiju_brain_fragment", "weight": 2, "functions": [{"function": "minecraft:set_count", "count": 1}]}
+    ]}
+  ]
+}

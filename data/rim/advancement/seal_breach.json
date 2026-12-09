@@ -1,0 +1,13 @@
+{
+  "parent": "rim:drift",
+  "display": {
+    "icon": {"id": "rim:breach_charge"},
+    "title": {"translate": "advancements.rim.seal_breach.title"},
+    "description": {"translate": "advancements.rim.seal_breach.description"},
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {"trigger": {"trigger": "minecraft:impossible"}}
+}

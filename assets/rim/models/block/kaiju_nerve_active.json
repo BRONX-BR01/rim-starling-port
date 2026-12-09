@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:block/sculk_sensor",
+  "textures": {"particle": "rim:block/kaiju_nerve_bottom", "bottom": "rim:block/kaiju_nerve_bottom", "side": "rim:block/kaiju_nerve_side", "top": "rim:block/kaiju_nerve_top", "tendrils": "rim:block/kaiju_nerve_tendril_active"}
+}

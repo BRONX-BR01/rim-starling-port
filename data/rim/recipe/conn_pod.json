@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["PGP", "GNG", "PPP"],
+  "key": {
+    "P": "rim:hull_plating",
+    "G": "minecraft:tinted_glass",
+    "N": "rim:neural_interface"
+  },
+  "result": {"id": "rim:conn_pod", "count": 1}
+}

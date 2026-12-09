@@ -1,0 +1,22 @@
+{
+  "template": "minecraft:stick",
+  "max_stack_size": 16,
+  "rarity": "uncommon",
+  "components": {
+    "minecraft:lore": [
+      {
+        "translate": "upgrade.rim.weapons.desc",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "translate": "tooltip.rim.upgrade.use",
+        "color": "dark_gray",
+        "italic": false,
+        "with": [
+          "3"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["BTB", "TCT", "BTB"],
+  "key": {
+    "B": "rim:kaiju_bone",
+    "T": "rim:kaiju_tooth",
+    "C": "rim:control_circuit"
+  },
+  "result": {"id": "rim:upgrade_fists", "count": 1}
+}

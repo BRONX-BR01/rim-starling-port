@@ -1,0 +1,4 @@
+{
+  "parent": "rim:block/tiled/t62",
+  "textures": {"all": "rim:block/kaiju_bone_deposit"}
+}

@@ -1,0 +1,7 @@
+{
+  "gives": {"id": "rim:hazmat_suit"},
+  "max_uses": 3,
+  "reputation_discount": 0.05,
+  "wants": {"id": "minecraft:emerald", "count": 10},
+  "xp": 15
+}

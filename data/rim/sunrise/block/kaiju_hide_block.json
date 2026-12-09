@@ -1,0 +1,9 @@
+{
+  "template": "minecraft:stone",
+  "properties": {
+    "hardness": 1.5,
+    "explosion_resistance": 3.0,
+    "map_color": 21,
+    "sounds": "minecraft:white_wool"
+  }
+}

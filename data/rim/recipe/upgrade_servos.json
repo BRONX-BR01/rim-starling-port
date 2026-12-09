@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["ABA", "BCB", "ABA"],
+  "key": {
+    "A": "rim:hydraulic_actuator",
+    "B": "rim:kaiju_bone",
+    "C": "rim:control_circuit"
+  },
+  "result": {"id": "rim:upgrade_servos", "count": 1}
+}

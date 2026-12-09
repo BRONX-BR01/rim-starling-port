@@ -1,0 +1,12 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "rim:block/kaiju_anemone_0"
+   },
+   {
+    "model": "rim:block/kaiju_anemone_1"
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "template": "minecraft:stone",
+  "properties": {
+    "hardness": 3.0,
+    "explosion_resistance": 6.0,
+    "light": 8,
+    "map_color": 23,
+    "sounds": "minecraft:netherite_block",
+    "occludes": false
+  },
+  "shapes": {
+    "properties": [],
+    "values": {},
+    "default": [
+      [
+        0.1875,
+        0.0,
+        0.1875,
+        0.8125,
+        0.875,
+        0.8125
+      ]
+    ]
+  },
+  "item": false
+}

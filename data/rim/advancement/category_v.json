@@ -1,0 +1,13 @@
+{
+  "parent": "rim:category_iv",
+  "display": {
+    "icon": {"id": "rim:nuclear_vortex_turbine"},
+    "title": {"translate": "advancements.rim.category_v.title"},
+    "description": {"translate": "advancements.rim.category_v.description"},
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {"trigger": {"trigger": "minecraft:impossible"}}
+}

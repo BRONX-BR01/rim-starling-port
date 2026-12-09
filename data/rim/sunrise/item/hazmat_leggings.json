@@ -1,0 +1,40 @@
+{
+  "template": "minecraft:iron_leggings",
+  "components": {
+    "minecraft:equippable": {
+      "slot": "legs",
+      "asset_id": "rim:hazmat",
+      "equip_sound": "minecraft:item.armor.equip_leather"
+    },
+    "minecraft:max_damage": 225,
+    "minecraft:enchantable": {
+      "value": 12
+    },
+    "minecraft:repairable": {
+      "items": "#rim:repairs_hazmat"
+    },
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:armor",
+        "id": "minecraft:armor.leggings",
+        "amount": 4.0,
+        "operation": "add_value",
+        "slot": "legs"
+      },
+      {
+        "type": "minecraft:armor_toughness",
+        "id": "minecraft:armor.leggings",
+        "amount": 0.0,
+        "operation": "add_value",
+        "slot": "legs"
+      }
+    ],
+    "minecraft:lore": [
+      {
+        "translate": "item.rim.hazmat.tooltip",
+        "color": "aqua",
+        "italic": false
+      }
+    ]
+  }
+}

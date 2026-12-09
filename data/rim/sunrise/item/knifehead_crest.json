@@ -1,0 +1,14 @@
+{
+  "template": "minecraft:stick",
+  "max_stack_size": 16,
+  "rarity": "uncommon",
+  "components": {
+    "minecraft:lore": [
+      {
+        "translate": "item.rim.knifehead_crest.tooltip.0",
+        "color": "gray",
+        "italic": false
+      }
+    ]
+  }
+}

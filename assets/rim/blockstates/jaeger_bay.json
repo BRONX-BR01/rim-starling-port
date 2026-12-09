@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "active=false": {
+   "model": "rim:block/jaeger_bay"
+  },
+  "active=true": {
+   "model": "rim:block/jaeger_bay_on"
+  }
+ }
+}

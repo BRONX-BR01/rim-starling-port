@@ -1,0 +1,7 @@
+{
+  "gives": {"id": "minecraft:emerald", "count": 12},
+  "max_uses": 8,
+  "reputation_discount": 0.05,
+  "wants": {"id": "rim:precursor_alloy"},
+  "xp": 30
+}

@@ -1,0 +1,4 @@
+{
+  "parent": "rim:block/tiled/t9",
+  "textures": {"all": "rim:block/kaiju_spleen_tissue"}
+}

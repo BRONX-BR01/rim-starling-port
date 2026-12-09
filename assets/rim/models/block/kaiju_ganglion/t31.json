@@ -1,0 +1,4 @@
+{
+  "parent": "rim:block/tiled/t31",
+  "textures": {"all": "rim:block/kaiju_ganglion"}
+}

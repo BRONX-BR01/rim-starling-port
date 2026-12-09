@@ -1,0 +1,4 @@
+{
+  "parent": "rim:block/tiled/t10",
+  "textures": {"all": "rim:block/kaiju_blue_gland"}
+}

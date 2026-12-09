@@ -1,0 +1,21 @@
+{
+  "template": "minecraft:stick",
+  "rarity": "uncommon",
+  "components": {
+    "minecraft:lore": [
+      {
+        "translate": "item.rim.drift_rig.tooltip.0",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "translate": "item.rim.drift_rig.tooltip.1",
+        "color": "gray",
+        "italic": false
+      }
+    ],
+    "minecraft:max_damage": 16,
+    "minecraft:damage": 0
+  },
+  "max_stack_size": 1
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["PCP", "ATA", "DPD"],
+  "key": {
+    "P": "rim:hull_plating",
+    "C": "rim:conn_pod",
+    "A": "rim:hydraulic_actuator",
+    "T": "rim:nuclear_vortex_turbine",
+    "D": "minecraft:dispenser"
+  },
+  "result": {"id": "rim:coyote_tango_core", "count": 1}
+}

@@ -1,0 +1,4 @@
+{
+  "parent": "rim:block/tiled_carpet/p1",
+  "textures": {"all": "rim:block/kaiju_blue"}
+}

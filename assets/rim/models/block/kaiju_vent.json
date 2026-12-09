@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {"top": "rim:block/kaiju_vent_top", "side": "rim:block/kaiju_vent_side", "bottom": "rim:block/kaiju_vent_side"}
+}

@@ -1,0 +1,7 @@
+{
+  "gives": {"id": "rim:ammonia_bottle", "count": 2},
+  "max_uses": 12,
+  "reputation_discount": 0.05,
+  "wants": {"id": "minecraft:emerald", "count": 2},
+  "xp": 1
+}

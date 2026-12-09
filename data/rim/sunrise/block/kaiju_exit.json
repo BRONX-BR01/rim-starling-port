@@ -1,0 +1,12 @@
+{
+  "template": "minecraft:cobweb",
+  "properties": {
+    "hardness": -1.0,
+    "explosion_resistance": 3600000.0,
+    "light": 15,
+    "map_color": 8,
+    "sounds": "minecraft:honey_block",
+    "occludes": false
+  },
+  "item": false
+}

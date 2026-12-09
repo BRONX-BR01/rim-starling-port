@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["L L", "YHY", "LYL"],
+  "key": {
+    "Y": "minecraft:yellow_wool",
+    "L": "minecraft:leather",
+    "H": "minecraft:slime_ball"
+  },
+  "result": {"id": "rim:hazmat_suit", "count": 1}
+}

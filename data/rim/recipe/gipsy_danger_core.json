@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["HCH", "ATA", "BPB"],
+  "key": {
+    "H": "rim:kaiju_hide",
+    "C": "rim:conn_pod",
+    "A": "rim:hydraulic_actuator",
+    "T": "rim:nuclear_vortex_turbine",
+    "B": "rim:kaiju_bone",
+    "P": "rim:hull_plating"
+  },
+  "result": {"id": "rim:gipsy_danger_core", "count": 1}
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["VGV", "GCG", "VGV"],
+  "key": {
+    "V": "rim:kaiju_blue_vial",
+    "G": "minecraft:gold_ingot",
+    "C": "rim:control_circuit"
+  },
+  "result": {"id": "rim:upgrade_reactor", "count": 1}
+}

@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {"rolls": {"type": "minecraft:uniform", "min": 3, "max": 6}, "entries": [
+      {"type": "minecraft:item", "name": "rim:hull_plating", "weight": 20,
+       "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 4}}]},
+      {"type": "minecraft:item", "name": "rim:control_circuit", "weight": 14,
+       "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]},
+      {"type": "minecraft:item", "name": "rim:hydraulic_actuator", "weight": 10,
+       "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 2}}]},
+      {"type": "minecraft:item", "name": "minecraft:iron_ingot", "weight": 16,
+       "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 3, "max": 9}}]},
+      {"type": "minecraft:item", "name": "minecraft:redstone", "weight": 12,
+       "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 4, "max": 12}}]},
+      {"type": "minecraft:item", "name": "minecraft:copper_ingot", "weight": 10,
+       "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 8}}]},
+      {"type": "minecraft:item", "name": "rim:jaeger_repair_kit", "weight": 8},
+      {"type": "minecraft:item", "name": "minecraft:bread", "weight": 8,
+       "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 5}}]}
+    ]},
+    {"rolls": 1, "entries": [
+      {"type": "minecraft:empty", "weight": 10},
+      {"type": "minecraft:item", "name": "rim:neural_interface", "weight": 3},
+      {"type": "minecraft:item", "name": "rim:kaiju_scanner", "weight": 4},
+      {"type": "minecraft:item", "name": "rim:hazmat_helmet", "weight": 2},
+      {"type": "minecraft:item", "name": "rim:hazmat_suit", "weight": 2},
+      {"type": "minecraft:item", "name": "rim:upgrade_servos", "weight": 1},
+      {"type": "minecraft:item", "name": "rim:nuclear_vortex_turbine", "weight": 1}
+    ]}
+  ]
+}

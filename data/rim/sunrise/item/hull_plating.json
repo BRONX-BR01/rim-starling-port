@@ -1,0 +1,12 @@
+{
+  "template": "minecraft:stick",
+  "components": {
+    "minecraft:lore": [
+      {
+        "translate": "item.rim.hull_plating.tooltip.0",
+        "color": "gray",
+        "italic": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "gives": {"id": "rim:control_circuit"},
+  "max_uses": 4,
+  "reputation_discount": 0.05,
+  "wants": {"id": "minecraft:emerald", "count": 14},
+  "xp": 15
+}

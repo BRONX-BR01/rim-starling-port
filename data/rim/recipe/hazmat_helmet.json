@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["YLY", "LGL"],
+  "key": {
+    "Y": "minecraft:yellow_wool",
+    "L": "minecraft:leather",
+    "G": "minecraft:glass_pane"
+  },
+  "result": {"id": "rim:hazmat_helmet", "count": 1}
+}

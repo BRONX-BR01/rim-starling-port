@@ -1,0 +1,4 @@
+{
+  "parent": "rim:block/tiled/t59",
+  "textures": {"all": "rim:block/kaiju_precursor_ore"}
+}

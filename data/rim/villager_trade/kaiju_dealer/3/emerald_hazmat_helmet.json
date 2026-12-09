@@ -1,0 +1,7 @@
+{
+  "gives": {"id": "rim:hazmat_helmet"},
+  "max_uses": 3,
+  "reputation_discount": 0.05,
+  "wants": {"id": "minecraft:emerald", "count": 6},
+  "xp": 10
+}

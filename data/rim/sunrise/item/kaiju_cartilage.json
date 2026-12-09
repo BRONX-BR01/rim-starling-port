@@ -1,0 +1,12 @@
+{
+  "template": "minecraft:stick",
+  "components": {
+    "minecraft:lore": [
+      {
+        "translate": "item.rim.kaiju_cartilage.tooltip.0",
+        "color": "gray",
+        "italic": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "rim:deploy_jaeger",
+  "display": {
+    "icon": {"id": "rim:kaiju_bone"},
+    "title": {"translate": "advancements.rim.first_kill.title"},
+    "description": {"translate": "advancements.rim.first_kill.description"},
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {"trigger": {"trigger": "minecraft:impossible"}}
+}

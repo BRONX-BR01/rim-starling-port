@@ -1,0 +1,10 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "rim:item/template_spawn_egg",
+    "tints": [
+      {"type": "minecraft:constant", "value": -12963259},
+      {"type": "minecraft:constant", "value": -46376}
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "parent": "rim:block/tiled/t32",
+  "textures": {"all": "rim:block/kaiju_brain"}
+}

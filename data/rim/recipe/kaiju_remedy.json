@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "rim:kaiju_liver",
+    "minecraft:glistering_melon_slice"
+  ],
+  "result": {"id": "rim:kaiju_remedy", "count": 1}
+}

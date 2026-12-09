@@ -1,0 +1,11 @@
+{
+  "sprite": "rim:block/kaiju_blue_still",
+  "temperature": 300,
+  "density": 1400,
+  "viscosity": 1800,
+  "light_level": 7,
+  "world": {
+    "bucket": false,
+    "block": "rim:kaiju_blue_pool"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["PCP", "ATA", "BDB"],
+  "key": {
+    "P": "rim:hull_plating",
+    "C": "rim:conn_pod",
+    "A": "rim:hydraulic_actuator",
+    "T": "rim:nuclear_vortex_turbine",
+    "B": "rim:kaiju_bone",
+    "D": "minecraft:diamond_block"
+  },
+  "result": {"id": "rim:horizon_brave_core", "count": 1}
+}

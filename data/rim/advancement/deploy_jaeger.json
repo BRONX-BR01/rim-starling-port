@@ -1,0 +1,13 @@
+{
+  "parent": "rim:root",
+  "display": {
+    "icon": {"id": "rim:conn_pod"},
+    "title": {"translate": "advancements.rim.deploy_jaeger.title"},
+    "description": {"translate": "advancements.rim.deploy_jaeger.description"},
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {"trigger": {"trigger": "minecraft:impossible"}}
+}

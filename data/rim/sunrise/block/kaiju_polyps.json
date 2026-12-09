@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:cobweb",
+  "properties": {
+    "hardness": 0.0,
+    "explosion_resistance": 0.0,
+    "light": 2,
+    "map_color": 24,
+    "sounds": "minecraft:hanging_roots",
+    "occludes": false
+  }
+}

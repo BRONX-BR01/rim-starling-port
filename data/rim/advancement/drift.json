@@ -1,0 +1,13 @@
+{
+  "parent": "rim:first_kill",
+  "display": {
+    "icon": {"id": "rim:drift_rig"},
+    "title": {"translate": "advancements.rim.drift.title"},
+    "description": {"translate": "advancements.rim.drift.description"},
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {"trigger": {"trigger": "minecraft:impossible"}}
+}

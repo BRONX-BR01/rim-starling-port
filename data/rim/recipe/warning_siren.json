@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" L ", "INI", " I "],
+  "key": {
+    "L": "minecraft:redstone_lamp",
+    "I": "minecraft:iron_ingot",
+    "N": "minecraft:note_block"
+  },
+  "result": {"id": "rim:warning_siren", "count": 1}
+}

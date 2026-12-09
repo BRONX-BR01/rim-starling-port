@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["PCP", "ATA", "PPP"],
+  "key": {
+    "P": "rim:hull_plating",
+    "C": "rim:conn_pod",
+    "A": "rim:hydraulic_actuator",
+    "T": "rim:nuclear_vortex_turbine"
+  },
+  "result": {"id": "rim:cherno_alpha_core", "count": 1}
+}

@@ -1,0 +1,15 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "rim:block/kaiju_polyps_0"
+   },
+   {
+    "model": "rim:block/kaiju_polyps_1"
+   },
+   {
+    "model": "rim:block/kaiju_polyps_2"
+   }
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "rim:kaiju_bone"
+  ],
+  "result": {"id": "rim:kaiju_bone_powder", "count": 3}
+}

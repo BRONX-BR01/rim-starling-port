@@ -1,0 +1,4 @@
+{
+  "parent": "rim:block/tiled/t29",
+  "textures": {"all": "rim:block/kaiju_flesh"}
+}

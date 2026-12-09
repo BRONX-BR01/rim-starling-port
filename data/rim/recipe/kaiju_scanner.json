@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" T ", "IGI", "ICI"],
+  "key": {
+    "T": "minecraft:redstone_torch",
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:glass_pane",
+    "C": "rim:control_circuit"
+  },
+  "result": {"id": "rim:kaiju_scanner", "count": 1}
+}

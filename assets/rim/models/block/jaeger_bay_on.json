@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {"top": "rim:block/jaeger_bay_top", "bottom": "rim:block/jaeger_bay_bottom", "side": "rim:block/jaeger_bay_side_on"}
+}

@@ -1,0 +1,9 @@
+{
+  "template": "minecraft:white_stained_glass",
+  "properties": {
+    "hardness": 0.6,
+    "explosion_resistance": 1.0,
+    "map_color": 17,
+    "sounds": "minecraft:honey_block"
+  }
+}

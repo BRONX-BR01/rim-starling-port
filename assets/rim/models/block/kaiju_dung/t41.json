@@ -1,0 +1,4 @@
+{
+  "parent": "rim:block/tiled/t41",
+  "textures": {"all": "rim:block/kaiju_dung"}
+}

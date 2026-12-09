@@ -1,0 +1,4 @@
+{
+  "parent": "rim:block/tiled/t48",
+  "textures": {"all": "rim:block/kaiju_liver_tissue"}
+}

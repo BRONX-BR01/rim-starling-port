@@ -1,0 +1,4 @@
+{
+  "parent": "rim:block/tiled/t7",
+  "textures": {"all": "rim:block/kaiju_lung_tissue"}
+}

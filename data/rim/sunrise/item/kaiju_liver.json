@@ -1,0 +1,13 @@
+{
+  "template": "minecraft:stick",
+  "max_stack_size": 16,
+  "components": {
+    "minecraft:lore": [
+      {
+        "translate": "item.rim.kaiju_liver.tooltip.0",
+        "color": "gray",
+        "italic": false
+      }
+    ]
+  }
+}

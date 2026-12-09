@@ -1,0 +1,20 @@
+{
+  "template": "minecraft:stick",
+  "max_stack_size": 16,
+  "rarity": "rare",
+  "components": {
+    "minecraft:lore": [
+      {
+        "translate": "item.rim.kaiju_pearl.tooltip.0",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "translate": "item.rim.kaiju_pearl.tooltip.1",
+        "color": "gray",
+        "italic": false
+      }
+    ],
+    "minecraft:enchantment_glint_override": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["VCV", "ATA", "BFB"],
+  "key": {
+    "V": "rim:kaiju_blue_vial",
+    "C": "rim:conn_pod",
+    "A": "rim:hydraulic_actuator",
+    "T": "rim:nuclear_vortex_turbine",
+    "B": "rim:kaiju_bone",
+    "F": "rim:kaiju_brain_fragment"
+  },
+  "result": {"id": "rim:striker_eureka_core", "count": 1}
+}

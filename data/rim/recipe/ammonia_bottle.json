@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "rim:kaiju_fertilizer",
+    "rim:kaiju_fertilizer"
+  ],
+  "result": {"id": "rim:ammonia_bottle", "count": 1}
+}

@@ -1,0 +1,13 @@
+{
+  "display": {
+    "icon": {"id": "rim:gipsy_danger_core"},
+    "title": {"translate": "advancements.rim.root.title"},
+    "description": {"translate": "advancements.rim.root.description"},
+    "background": "minecraft:textures/block/blue_terracotta.png",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {"tick": {"trigger": "minecraft:tick"}}
+}

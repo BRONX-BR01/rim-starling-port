@@ -1,0 +1,13 @@
+{
+  "parent": "rim:root",
+  "display": {
+    "icon": {"id": "rim:kaiju_tooth"},
+    "title": {"translate": "advancements.rim.on_foot.title"},
+    "description": {"translate": "advancements.rim.on_foot.description"},
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {"trigger": {"trigger": "minecraft:impossible"}}
+}

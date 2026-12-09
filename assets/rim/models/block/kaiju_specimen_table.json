@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {"particle": "rim:block/kaiju_specimen_table_front", "up": "rim:block/kaiju_specimen_table_top", "down": "rim:block/kaiju_specimen_table_bottom", "north": "rim:block/kaiju_specimen_table_front", "south": "rim:block/kaiju_specimen_table_front", "east": "rim:block/kaiju_specimen_table_side", "west": "rim:block/kaiju_specimen_table_side"}
+}

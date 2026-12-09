@@ -1,0 +1,9 @@
+{
+  "template": "minecraft:bone_block",
+  "properties": {
+    "hardness": 2.0,
+    "explosion_resistance": 4.0,
+    "map_color": 36,
+    "sounds": "minecraft:bone_block"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:stone",
+  "properties": {
+    "hardness": 30.0,
+    "explosion_resistance": 1200.0,
+    "light": 5,
+    "requires_tool": true,
+    "map_color": 55,
+    "sounds": "minecraft:ancient_debris"
+  }
+}
