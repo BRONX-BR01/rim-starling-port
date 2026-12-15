@@ -17,8 +17,8 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends libasound2-dev libudev-dev
       - run: |
           T="$(find "$RUNNER_TEMP/tool" -name cargo-sunrise-mod -type f)"
-          "$T" sunrise-mod build --update-lock && "$T" sunrise-mod check --release v1.0.1
+          "$T" sunrise-mod pin 814d486a73389a36d02a4e5b1e04e43edd13a439 && "$T" sunrise-mod build && "$T" sunrise-mod check --release v1.0.1
       - if: always()
         run: |
           find . "$HOME/.cache" -name build.log -exec tail -n 300 {} \; || true
-          echo ===LOCK===; git diff Cargo.lock; echo ===FIM===
+          git status --short; echo ===LOCK===; base64 -w0 Cargo.lock; echo; echo ===FIM===; git diff sunrise-mod.toml Cargo.toml
