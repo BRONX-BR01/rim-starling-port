@@ -1,10 +1,11 @@
 id = "rim"
 name = "Rim"
-version = "1.0.0-beta"
+version = "1.0.0"
 description = "Starling port of the Rim mod (Pacific Rim): Kaiju and Jaegers, Kaiju interiors, Jaeger wrecks, the Kaiju Dealer villager, blocks, items and recipes. Port by BRONX-BR01 (github.com/BRONX-BR01)."
-authors = ["BRONX-BR01 (port)"]
-credits = "Port by BRONX-BR01 - https://github.com/BRONX-BR01. Original Rim mod (NeoForge) by the Rim Mod Team."
-homepage = "https://github.com/BRONX-BR01"
+authors = ["ThePoupyBuTers (original Rim mod)", "BRONX-BR01 (port)"]
+credits = "Original Rim mod (idea, models, textures, sounds and design) by ThePoupyBuTers: https://www.curseforge.com/minecraft/mc-mods/rim. Port by BRONX-BR01: https://github.com/BRONX-BR01."
+license = "LicenseRef-Rim-Permission"
+homepage = "https://github.com/BRONX-BR01/rim-starling-port"
 side = "both"
 api = "0.2"
 capabilities = ["registries"]
