@@ -1,0 +1,24 @@
+name: Teste SDK
+on:
+  push:
+    branches: [teste-sdk]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSL -O https://github.com/sunrise-org/sunrise/releases/download/sdk-814d486a73389a36d02a4e5b1e04e43edd13a439/tool-x86_64-unknown-linux-gnu.tar.xz
+          echo "8b36071422f2174581934d1d7fad070c13d2601952f8e8c5bbe2a7bf64d68712  tool-x86_64-unknown-linux-gnu.tar.xz" | sha256sum -c
+          mkdir tool && tar -xJf tool-x86_64-unknown-linux-gnu.tar.xz -C tool
+          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends libasound2-dev libudev-dev
+      - run: |
+          T="$(find "$RUNNER_TEMP/tool" -name cargo-sunrise-mod -type f)"
+          "$T" sunrise-mod build --update-lock && "$T" sunrise-mod check --release v1.0.1
+      - if: always()
+        run: |
+          find . "$HOME/.cache" -name build.log -exec tail -n 300 {} \; || true
+          echo ===LOCK===; git diff Cargo.lock; echo ===FIM===
